@@ -1,0 +1,13 @@
+# For micro:bit v2
+
+[target.thumbv7em-none-eabi]
+runner = "probe-rs run --chip nRF52833_xxAA --protocol swd"
+rustflags = [
+  "-C", "link-arg=-Tlink.x"
+]
+
+[target.thumbv7em-none-eabihf]
+runner = "probe-rs run --chip nRF52833_xxAA --protocol swd"
+rustflags = [
+  "-C", "link-arg=-Tlink.x",
+]

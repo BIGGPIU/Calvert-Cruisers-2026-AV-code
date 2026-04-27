@@ -1,0 +1,8 @@
+
+build
+
+cargo build --target thumbv7em-none-eabihf
+
+flash 
+
+cargo flash --chip nrf52833_xxAA --target thumbv7em-none-eabihf 
